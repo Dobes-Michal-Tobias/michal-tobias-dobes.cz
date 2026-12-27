@@ -12,6 +12,15 @@
   function current() {
     return root.dataset.theme || (system.matches ? 'dark' : 'light');
   }
+  // Vložené aplikace (iframe s data-theme-sync) dostanou volbu zprávou; null = podle systému.
+  function send(frame) {
+    frame.contentWindow.postMessage({ type: 'theme', theme: root.dataset.theme || null }, new URL(frame.src).origin);
+  }
+  function syncFrames(only) {
+    document.querySelectorAll('iframe[data-theme-sync]').forEach(function (f) {
+      if (!only || f.contentWindow === only) send(f);
+    });
+  }
   function label() {
     if (!btn) return;
     var toLight = current() === 'dark';
@@ -29,11 +38,16 @@
       if (followSystem) localStorage.removeItem('theme'); else localStorage.setItem('theme', next);
     } catch (e) {}
     label();
+    syncFrames();
   }
 
   var s = saved();
   if (s === 'dark' || s === 'light') root.dataset.theme = s;
   if (system.addEventListener) system.addEventListener('change', label);
+
+  window.addEventListener('message', function (e) {
+    if (e.data && e.data.type === 'theme-request') syncFrames(e.source);
+  });
 
   document.addEventListener('DOMContentLoaded', function () {
     var header = document.querySelector('header.site');

@@ -48,6 +48,7 @@ html { scroll-behavior: smooth; }
 
 /* Grafy a mapy jsou laděné na bílé pozadí, v obou režimech */
 img, iframe { background: #fff; }
+iframe[data-theme-sync] { background: var(--bg); } /* aplikace, které umí režim převzít */
 
 body {
   margin: 0;
