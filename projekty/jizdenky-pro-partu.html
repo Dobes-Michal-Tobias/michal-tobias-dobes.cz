@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak koupit jízdenky pro partu a nepřeplatit — Michal Tobiáš Dobeš</title>
+<meta name="description" content="Krajské, skupinové a celodenní jízdenky se dají kombinovat, ale ručně to nikdo počítat nechce. Nástroj, který najde nejlevnější sadu pro celou skupinu a celý výlet.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Jak koupit jízdenky pro partu a nepřeplatit — Michal Tobiáš Dobeš">
+<meta property="og:description" content="Krajské, skupinové a celodenní jízdenky se dají kombinovat, ale ručně to nikdo počítat nechce. Nástroj, který najde nejlevnější sadu pro celou skupinu a celý výlet.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  .back-link { font-family: var(--font-mono); font-size: .8rem; margin-bottom: 1.5rem; display: inline-block; }
+  .tool-link { display: inline-block; border: 1px solid var(--ink); padding: .6rem 1.1rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+  .tool-link:hover { background: var(--ink); color: var(--bg); }
+  .table-scroll { overflow-x: auto; margin: 1.5rem 0; }
+  .info-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  .info-table th, .info-table td { border: 1px solid var(--rule); padding: .55rem .8rem; text-align: left; vertical-align: top; }
+  .info-table th { font-family: var(--font-mono); font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; }
+  .info-table caption { font-family: var(--font-mono); font-size: .78rem; color: var(--muted); text-align: left; margin-bottom: .5rem; caption-side: top; }
+  .info-table td.num { font-family: var(--font-mono); text-align: right; white-space: nowrap; }
+</style>
+<script data-goatcounter="https://michaltobiasdobes.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+  <div class="site-name"><a href="../index.html">Michal Tobiáš Dobeš</a></div>
+  <nav class="site-nav" aria-label="Hlavní navigace">
+    <a href="../index.html">o mně</a>
+    <a href="../projekty.html" aria-current="page">projekty</a>
+  </nav>
+</header>
+
+<main>
+  <a class="back-link" href="../projekty.html">&larr; zpět na projekty</a>
+
+  <p class="eyebrow">Nástroj</p>
+  <h1 class="page-title">Jak koupit jízdenky pro partu a nepřeplatit</h1>
+  <p class="subtitle with-dates">nejlevnější kombinace krajských, skupinových a celodenních jízdenek</p>
+  <p class="page-dates">vytvořeno 12/2026 · ceny zkontrolované 27. 12. 2026</p>
+
+  <section class="block">
+    <p>Dva dospělí a tři děti jedou v sobotu z Brna do Svitav a zpátky. Když si každý koupí jízdenku Českých drah, zaplatí dohromady 1 204 Kč. Skupinová víkendová jízdenka ČD stojí 999 Kč. Stejnými vlaky se ale dá jet i za 510 Kč: na jednu jednodenní jízdenku IDS JMK do Březové nad Svitavou a odtud na jednotlivé jízdenky IREDO.</p>
+    <p>Nikdo nemusí vystupovat ani přestupovat. Stačí vědět, kde končí jeden tarif a začíná druhý, že o víkendu a ve svátek platí jednodenní jízdenka IDS JMK až pro pět lidí, z toho nejvýš dva starší 15 let. Napsal jsem nástroj, který to spočítá za vás.</p>
+    <p><a class="tool-link" href="https://dobes-michal-tobias.github.io/TicketOptimizer/">Spočítat jízdenky &rarr;</a></p>
+  </section>
+
+  <section class="block">
+    <h2 class="section-label">kolik se dá ušetřit</h2>
+    <div class="table-scroll">
+    <table class="info-table">
+      <caption>Cesta tam a zpět v jednom dni, ceny v Kč při nákupu v aplikaci, leden 2027</caption>
+      <thead><tr><th>Kdo a kam</th><th>Každý zvlášť*</th><th>Nejlépe s ČD a OneTicketem</th><th>Nejlevnější kombinace</th></tr></thead>
+      <tbody>
+        <tr><td>2 dospělí a 3 děti, Brno – Svitavy, sobota</td><td class="num">1 204</td><td class="num">999</td><td class="num"><strong>510</strong></td></tr>
+        <tr><td>2 dospělí a 3 děti, Brno – Svitavy, středa</td><td class="num">1 204</td><td class="num">1 118</td><td class="num"><strong>886</strong></td></tr>
+        <tr><td>3 vedoucí a 18 dětí, Brno – Svitavy, sobota</td><td class="num">4 128</td><td class="num">3 890</td><td class="num"><strong>1 966</strong></td></tr>
+        <tr><td>2 dospělí s koly, Olomouc – Jeseník, sobota</td><td class="num">1 140</td><td class="num">539</td><td class="num"><strong>402</strong></td></tr>
+        <tr><td>2 dospělí a 3 děti, Olomouc – Jeseník, sobota</td><td class="num">1 712</td><td class="num">379</td><td class="num"><strong>379</strong></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>* Jednotlivé jízdenky ČD nebo OneTicket bez skupinové slevy. Akční jízdenky, jejichž cena se mění podle poptávky, v tabulce nejsou.</p>
+    <p>Poslední řádek ukazuje, že někdy není co vymýšlet: celá cesta vede jedním krajem a nejlevnější je jeho skupinová víkendová jízdenka od Českých drah. Kombinovat se vyplatí hlavně přes hranice krajů, ve větší skupině a s kolem.</p>
+  </section>
+
+  <section class="block">
+    <h2 class="section-label">jak to funguje</h2>
+    <p>Zadáte, kdo jede (děti, studenti, dospělí, senioři, držitelé In Karty, kola, psi), a vyberete spoje na celý výlet, klidně na několik dní. Nástroj rozdělí cestu na úseky mezi zastávkami, u každého zjistí, které tarify na něm platí, a vybere nejlevnější sadu jízdenek, která každému pokryje každý úsek. Je to klasická úloha celočíselného programování, takže nástroj projde všechny kombinace jízdenek, které zná, a najde opravdu tu nejlevnější.</p>
+    <p>Počítá se přímo ve vašem prohlížeči. Kdo s vámi jede, se nikam neposílá, jen hledání spojů jde přes službu Transitous.</p>
+  </section>
+
+  <section class="block">
+    <h2 class="section-label">na co si dát pozor</h2>
+    <ul class="plain">
+      <li>Je to pokusný nástroj bez záruky. Před nákupem si cenu ověřte v aplikaci dopravce, zvlášť u položek se znakem ≈ a u poznámek „ověř“.</li>
+      <li>Zná IDS JMK, IREDO, VDV (Vysočina), IDSOK (Olomoucký kraj), PID, České dráhy a OneTicket. Jinde v republice počítá jen s ČD a OneTicketem.</li>
+      <li>Nezná akční jízdenky ČD ani ceny RegioJetu a Leo Expressu. Při jedné delší cestě v málo lidech mohou vyjít levněji.</li>
+      <li>U PID a IDSOK chybí jednotlivé jízdenky podle pásem a zón, počítají se jen časové a skupinové.</li>
+      <li>Nepočítá slevy ZTP a ZTP/P ani 1. třídu.</li>
+      <li>Ceny aktualizuji ručně. Datum poslední kontroly je na stránce nástroje dole.</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h2 class="section-label">data a zdroje</h2>
+    <ul class="plain">
+      <li><span class="tag">tarify</span><a href="https://content.idsjmk.cz/cenik/Tarif.pdf" target="_blank" rel="noopener noreferrer">IDS JMK</a>, <a href="https://iredo.info/wp-content/uploads/2026/11/Tarif-IDS-IREDO-od-2026-12-13-vc.-Ceniku-jizdneho-IREDO.pdf" target="_blank" rel="noopener noreferrer">IREDO</a>, <a href="https://www.kr-vysocina.cz/cenik/ms-188147/p1=188147" target="_blank" rel="noopener noreferrer">VDV</a>, <a href="https://www.idsok.cz/wp-content/uploads/2025/06/Cenik-D-od-01_07_2025.pdf" target="_blank" rel="noopener noreferrer">IDSOK</a>, <a href="https://pid.cz/wp-content/uploads/system/tarif_spp_historie/Tarif_PID_2026-01-01_komplet_d1_d2_d3_d4_d5_d6_d7_d8.pdf" target="_blank" rel="noopener noreferrer">PID</a>, <a href="https://www.cd.cz/assets/info/cim-se-ridime/tarif-cd_1.pdf" target="_blank" rel="noopener noreferrer">České dráhy</a>, <a href="https://mf.gov.cz/assets/attachments/2026-10-06_Cenovy-vestnik-94-2026.pdf" target="_blank" rel="noopener noreferrer">OneTicket</a> (zkontrolováno 27. 12. 2026).</li>
+      <li><span class="tag">jízdní řády</span><a href="https://transitous.org/sources/" target="_blank" rel="noopener noreferrer">Transitous a jeho zdroje</a>.</li>
+      <li><span class="tag">mapa</span>Tratě a hranice krajů © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">přispěvatelé OpenStreetMap</a>, zóny KORDIS JMK.</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h2 class="section-label">nástroj a kód</h2>
+    <ul class="plain">
+      <li><span class="tag">nástroj</span><a href="https://dobes-michal-tobias.github.io/TicketOptimizer/">Jízdenky pro partu</a></li>
+      <li><span class="tag">repo</span><a href="https://github.com/Dobes-Michal-Tobias/TicketOptimizer" target="_blank" rel="noopener noreferrer">TicketOptimizer na GitHubu</a>. Našli jste špatnou cenu? Napište mi to tam.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site">
+  <span>© 2026 Michal Tobiáš Dobeš</span>
+  <a href="https://github.com/Dobes-Michal-Tobias" target="_blank" rel="noopener noreferrer">https://github.com/Dobes-Michal-Tobias</a>
+</footer>
+
+</div>
+</body>
+</html>
