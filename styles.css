@@ -180,6 +180,12 @@ ul.plain li::before { content: "–"; position: absolute; left: 0; color: var(--
 }
 .sort-control .sort-dir-btn:hover { color: var(--accent); }
 
+.filter-control { margin-bottom: .5rem; }
+
+/* Topics: quieter than the type tag */
+.entry-topics { font-family: var(--font-mono); font-size: .78rem; color: var(--muted); margin: 0 0 .5rem; }
+.eyebrow .topics { color: var(--muted); margin-left: .75em; text-transform: none; letter-spacing: 0; }
+
 /* Entry cards (projects / courses) */
 .entry { padding: 1.4rem 0; border-bottom: 1px solid var(--rule); }
 .entry:last-child { border-bottom: none; }
@@ -189,6 +195,13 @@ ul.plain li::before { content: "–"; position: absolute; left: 0; color: var(--
 .entry-link { font-family: var(--font-mono); font-size: .85rem; margin: 0; }
 
 .placeholder { color: var(--placeholder); font-style: italic; }
+
+/* Home page */
+h1.home-name { font-size: 1.6rem; font-weight: 600; line-height: 1.3; margin: 0; flex: 1 1 100%; }
+.intro p { margin: 0 0 1rem; }
+.contact { font-family: var(--font-mono); font-size: .85rem; }
+.contact a { margin-right: 1.5rem; }
+section[id] { scroll-margin-top: 1.5rem; }
 
 /* Footer */
 footer.site {

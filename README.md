@@ -7,7 +7,9 @@ Osobní web Michala Tobiáše Dobeše — statické HTML/CSS, žádný framework
 
 ## Struktura
 
-- `index.html`, `projekty.html` — hlavní stránky (CZ), `en/` — jejich anglické protějšky
+- `index.html` — úvod, výzkum a seznam projektů (CZ), `en/index.html` — anglická verze (bez seznamu projektů)
+- `projekty.html`, `en/projekty.html` — jen přesměrování ze starých adres
+- `aplikace.html` — rozcestník aplikací
 - `projekty/*.html` — jednotlivé podstránky projektů
 - `styles.css` — sdílený design systém pro celý web
 - `assets/` — obrázky, grafy a další statické soubory
