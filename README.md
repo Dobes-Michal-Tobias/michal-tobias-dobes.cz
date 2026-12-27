@@ -12,6 +12,7 @@ Osobní web Michala Tobiáše Dobeše — statické HTML/CSS, žádný framework
 - `aplikace.html` — rozcestník aplikací
 - `projekty/*.html` — jednotlivé podstránky projektů
 - `styles.css` — sdílený design systém pro celý web
+- `theme.js` — tmavý/světlý režim (výchozí podle systému)
 - `assets/` — obrázky, grafy a další statické soubory
 
 Detaily designového systému a konvencí viz [`CLAUDE.md`](CLAUDE.md).

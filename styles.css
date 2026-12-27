@@ -12,11 +12,42 @@
   --max-width: 700px;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+}
+
+/* Tmavý režim: podle systému, tlačítko (theme.js) ho přepíše přes data-theme.
+   Obě sady hodnot musí zůstat stejné. Jen screen, tisk je vždy světlý. */
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #16181b;
+    --ink: #e4e2dc;
+    --accent: #e8814f;
+    --accent-soft: #94522f;
+    --muted: #9ea3ab;
+    --rule: #34373c;
+    --placeholder: #8c8c84;
+  }
+}
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #16181b;
+    --ink: #e4e2dc;
+    --accent: #e8814f;
+    --accent-soft: #94522f;
+    --muted: #9ea3ab;
+    --rule: #34373c;
+    --placeholder: #8c8c84;
+  }
 }
 
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
+
+/* Grafy a mapy jsou laděné na bílé pozadí, v obou režimech */
+img, iframe { background: #fff; }
 
 body {
   margin: 0;
@@ -84,6 +115,18 @@ nav.site-nav a[aria-current="page"] {
 .lang-switch a { text-decoration: none; color: var(--muted); }
 .lang-switch a.active { color: var(--ink); font-weight: 600; }
 .lang-switch span { color: var(--rule); margin: 0 .25em; }
+
+.theme-btn {
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--muted);
+}
+.theme-btn:hover { color: var(--accent); }
+.lang-switch .theme-btn { margin-left: 1.25rem; }
 
 /* Page heading block */
 .eyebrow {
